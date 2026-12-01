@@ -63,3 +63,21 @@ Los 22 esquemas estáticos y 10 talleres identificados en los archivos JS actual
 ## Ampliación pedagógica — 1 de diciembre de 2026
 
 Se incorporó `laminas-pedagogicas.js`: 22 tarjetas SVG explicativas (3 por capítulo, 4 en socioeconomía), un gráfico interactivo con la matriz recuperada de 10 tratamientos, selección de denominador (por tratamiento, por grupo dentro de la matriz, o hectáreas), índices ponderados a partir de la misma matriz y un esquema de síntesis. Las miniaturas conceptuales inspiradas en la captura aportada no representan geografías reales. No se ejecutaron nuevos cruces espaciales. El código pasó prueba de sintaxis y ejecución con DOM simulado; queda pendiente prueba visual integral en navegador y cotejo con todos los originales. Los 113 componentes del inventario conversacional no se declaran recuperados íntegramente; las láminas nuevas son reconstrucciones pedagógicas, no recuperación literal de todos los gráficos.
+
+## Recuperación a partir de la impresión de la conversación original
+
+Fuente nueva aportada por la usuaria: **Modelo de ocupación Cali 2026.pdf** (166 páginas físicas en el archivo recibido; 77 páginas sin contenido textual ni dibujos distintos del fondo). Se extrajeron localmente 57 recortes de los originales impresos, con un catálogo HTML, inventario JSON, páginas fuente y texto sin resumir. Los archivos binarios del paquete local aún no se han transferido al repositorio; no se declaran publicados. Esta evidencia reemplaza la identificación aproximada de títulos en las auditorías previas, pero no sustituye los talleres activos.
+
+| Sección | Páginas originales | Recortes | Hallazgos prioritarios |
+|---|---|---:|---|
+| Introducción | 1–8 | 6 | Cuatro operaciones, sketch inicial, escalones de edificabilidad, escalas de redesarrollo y secuencia de la norma al territorio |
+| 01 | 52–58 | 8 | Corte occidente–oriente, árbol del sistema ambiental art. 15, EEP/EEC, conectividad, **Sketch 01 de ríos y estructura ambiental (p. 56)**, clasificación, expansión y Sketch 02 (parcial por sobreimpresión) |
+| 02 | 59–66 | 9 | Capas de soporte y estratos, lados de manzana, distribución de seis estratos, Sketch 03 con 22 comunas, perfiles y heterogeneidad barrial, posibles efectos sociales y ejercicio de focalización |
+| 03 | 73–80 | 9 | Comparaciones morfológicas CSU/CTL, C1, C2/C3/C4, R1/R2, MI, D1/D2 y distribución de superficies; faltan continuaciones de los cruces |
+| 04 | 80–87 | 9 | Huella y superficie acumulada, 4/6/12 pisos con IC 3, ICI/ICA/ICP, C3 vs C4 (4.900 m²), simulador, coeficientes de aporte, rangos de ICA y mecanismos ICP |
+| 05 | 87–94 | 7 | Generación de valor, cargas locales/generales, cuatro propietarios y gestión asociada, balance económico, cesiones 10.000 m², propiedad y sección de área privada de vocación pública |
+| 06 | 94–100 | 0 | Desarrollo no conservado íntegramente; gráfico superpuesto en p. 94 y páginas en blanco |
+| 07 | 101–109 | 6 | Art. 54, cuatro estados de amenaza y riesgo, tres fenómenos, ACR comunal, **Sketch 07.2 sistema de inundaciones (p. 107)**, Jarillón. Faltan continuaciones |
+| Editorial | 109–111 | 3 | Portada por capas, simulador axonométrico y sistema gráfico |
+
+La copia impresa no contiene el funcionamiento original de los controles interactivos, ni los mapas PNG adjuntos que quedaron como enlaces. No reconstruirlos como si fueran originales. Conservar los análisis existentes y los recortes originales como archivo de respaldo; no repetir espacializaciones. La prioridad editorial es recuperar las figuras en el apartado que las explica, mantener sus leyendas y asociarlas con su página fuente.
