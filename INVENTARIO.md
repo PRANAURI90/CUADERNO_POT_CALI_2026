@@ -43,3 +43,19 @@ Se excluyen de las figuras principales las versiones erróneas o preliminares de
 - No presentar presupuestos por estrato, intersecciones prediales ni impactos sobre hogares sin fuente y método verificables.
 - No modificar POT_CALI_2: las copias efectuadas son lecturas del repositorio de origen y escrituras en el repositorio independiente.
 
+
+## Auditoría del 1 de diciembre de 2026 — prioridad: esquemas preexistentes
+
+No se hizo una nueva espacialización ni se recalcularon intersecciones. Se retiraron los visores adicionales de la revisión y se preservaron las matrices originales del observatorio como soporte documental (clasificación y perímetro 2014–2026, transiciones de tratamientos y actividad, cruces exploratorios ya calculados de ACA/ACR y microzonas). El índice visual enlaza directamente los esquemas y talleres existentes por capítulo, sin sustituirlos por cartografía.
+
+| Capítulo | Esquemas y talleres identificados en el código actual |
+|---|---|
+| 01 | Sección oeste–este; conectividad EEP/EEC; secuencia de expansión |
+| 02 | Prototipo HTML original íntegro; mapa y estadística de estratos por comuna; consulta barrial |
+| 03 | Operaciones morfológicas; actuación predial / Plan Manzana / Plan Parcial |
+| 04 | Igual IC y distintas volumetrías; IO frente a IC; restricciones de altura; ICI/ICA/ICP; cesión adicional; transferencia ICT |
+| 05 | Cesiones y propiedad; cargas generales y locales; área privada de vocación pública; captura de valor; VIP e ICA |
+| 06 | Tiempos de infraestructura y transformación; perfil vial RUTA; equipamientos multifuncionales; ejercicio de inversión |
+| 07 | Amenaza y exposición; fenómenos físicos; concurrencia multiamenaza; Jarillón; franjas; cuenca; respuesta sísmica; escorrentía; AHDI; reasentamiento y recuperación; composición socioeconómica |
+
+Los 22 esquemas estáticos y 10 talleres identificados en los archivos JS actuales son reproducciones o reconstrucciones salvo el prototipo histórico explícitamente conservado. La biblioteca identifica el ZIP original (1.082.530 bytes), el SVG download(2).svg y los PNG corregidos, pero sus archivos binarios no pudieron materializarse en esta sesión. No se certifica recuperación literal de todos los esquemas ni de todos los mensajes. Los resultados de riesgo por barrio pendientes no se sustituyen por nuevas estimaciones. Sin cambios al repositorio del observatorio POT_CALI_2.
